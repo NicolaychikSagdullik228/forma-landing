@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="760" viewBox="0 0 900 760" fill="none">
+  <rect width="900" height="760" rx="8" fill="#E5E7D9"/>
+  <circle cx="690" cy="170" r="190" fill="#D3EC58"/>
+  <path d="M0 570C140 480 242 511 364 567C495 628 620 637 900 485V760H0V570Z" fill="#C8CEC0"/>
+  <path d="M80 0H366V760H80V0Z" fill="#F6F5EE"/>
+  <path d="M113 72H334V393H113V72Z" fill="#C5CBB9"/>
+  <path d="M113 72H334V393H113V72Z" stroke="#242A24" stroke-opacity=".16" stroke-width="2"/>
+  <path d="M222 72V393M113 231H334" stroke="#F6F5EE" stroke-width="8"/>
+  <rect x="390" y="110" width="410" height="500" rx="5" fill="#FCFBF6"/>
+  <rect x="430" y="151" width="330" height="30" rx="4" fill="#ECEDE4"/>
+  <circle cx="447" cy="166" r="5" fill="#D0E94F"/>
+  <rect x="470" y="162" width="70" height="7" rx="3.5" fill="#B3B9A8"/>
+  <rect x="430" y="220" width="178" height="192" rx="4" fill="#D8DDCD"/>
+  <circle cx="519" cy="314" r="54" fill="#D2EB58"/>
+  <path d="M484 319C507 278 530 280 554 316C535 352 510 354 484 319Z" fill="#7E8C55"/>
+  <rect x="628" y="220" width="132" height="13" rx="6.5" fill="#3C443B"/>
+  <rect x="628" y="246" width="112" height="7" rx="3.5" fill="#AEB5A6"/>
+  <rect x="628" y="263" width="121" height="7" rx="3.5" fill="#AEB5A6"/>
+  <rect x="628" y="299" width="90" height="26" rx="13" fill="#D2EB58"/>
+  <rect x="430" y="442" width="330" height="1" fill="#D9DDD1"/>
+  <rect x="430" y="470" width="94" height="94" rx="3" fill="#E9E9DF"/>
+  <rect x="542" y="470" width="94" height="94" rx="3" fill="#E9E9DF"/>
+  <rect x="654" y="470" width="106" height="94" rx="3" fill="#E9E9DF"/>
+  <path d="M458 537L477 503L495 537H458Z" fill="#9DAA73"/>
+  <circle cx="589" cy="515" r="24" fill="#D2EB58"/>
+  <path d="M676 538C692 494 720 492 737 538H676Z" fill="#9DAA73"/>
+  <rect x="120" y="465" width="210" height="150" rx="4" fill="#B8C0AD"/>
+  <rect x="143" y="488" width="164" height="12" rx="6" fill="#F7F6EF"/>
+  <rect x="143" y="514" width="120" height="7" rx="3.5" fill="#E1E5D9"/>
+  <rect x="143" y="531" width="140" height="7" rx="3.5" fill="#E1E5D9"/>
+  <rect x="143" y="560" width="74" height="25" rx="12.5" fill="#D4ED59"/>
+  <path d="M0 687H900" stroke="#242A24" stroke-opacity=".14" stroke-width="2"/>
+  <circle cx="760" cy="670" r="15" fill="#252B25"/>
+  <circle cx="760" cy="670" r="5" fill="#D3EC58"/>
+</svg>

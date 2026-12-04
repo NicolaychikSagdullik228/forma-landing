@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="650" viewBox="0 0 900 650" fill="none">
+  <rect width="900" height="650" fill="#D7D1C2"/>
+  <rect x="68" y="70" width="764" height="510" rx="4" fill="#E8E3D7"/>
+  <circle cx="690" cy="185" r="122" fill="#C7D34E"/>
+  <rect x="126" y="134" width="274" height="382" rx="3" fill="#F8F5EA"/>
+  <rect x="153" y="166" width="220" height="18" rx="9" fill="#30372D"/>
+  <text x="153" y="283" fill="#30372D" font-family="Arial,sans-serif" font-size="72" font-weight="700" letter-spacing="-5">AURA</text>
+  <path d="M153 315H350" stroke="#B6B7A7" stroke-width="2"/>
+  <text x="153" y="350" fill="#737869" font-family="Arial,sans-serif" font-size="15" letter-spacing="3">CARE FOR EVERY DAY</text>
+  <rect x="474" y="252" width="250" height="235" rx="7" fill="#B8A88D"/>
+  <rect x="500" y="220" width="198" height="70" rx="12" fill="#EEE6D6"/>
+  <rect x="537" y="194" width="124" height="42" rx="9" fill="#A99A80"/>
+  <rect x="542" y="326" width="112" height="115" rx="3" fill="#E6DDC9"/>
+  <text x="559" y="374" fill="#30372D" font-family="Arial,sans-serif" font-size="24" font-weight="700">AURA</text>
+  <path d="M557 391H641" stroke="#87906A" stroke-width="2"/>
+  <text x="557" y="414" fill="#737869" font-family="Arial,sans-serif" font-size="9" letter-spacing="2">BOTANICAL</text>
+  <ellipse cx="690" cy="507" rx="84" ry="19" fill="#A69A84" opacity=".55"/>
+  <path d="M755 400C798 349 811 301 791 270C765 288 744 337 755 400Z" fill="#84906C"/>
+  <path d="M753 403C711 350 704 313 719 282C745 302 762 350 753 403Z" fill="#9BA781"/>
+</svg>
